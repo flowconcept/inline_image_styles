@@ -1,9 +1,11 @@
 {
   "name": "flowconcept/inline_image_styles",
   "description": "Applies image styles to inline image using an input format filter.",
-  "version": "master",
+  "version": "2.0.0",
   "type": "drupal-module",
   "license": "GPL-2.0+",
   "minimum-stability": "dev",
-  "require": { }
+  "require": {
+    "ext-dom": "*"
+  }
 }

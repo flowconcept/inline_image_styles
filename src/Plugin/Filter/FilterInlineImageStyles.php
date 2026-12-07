@@ -8,13 +8,11 @@
 namespace Drupal\inline_image_styles\Plugin\Filter;
 
 use Drupal;
+use Drupal\Core\Url;
 use Drupal\filter\FilterProcessResult;
 use Drupal\filter\Plugin\FilterBase;
 use Drupal\Core\Form\FormStateInterface;
 use Drupal\Component\Utility\Html;
-use DOMDocument;
-use DOMNode;
-use DOMElement;
 
 /**
  * Provides a filter to restrict images to site.
